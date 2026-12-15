@@ -1,0 +1,36 @@
+{
+  "name": "dhi-ppt-style",
+  "version": "1.2.0",
+  "description": "大连重工（DHI）政务汇报 PPT 风格包：23 版式原生直出引擎（含 7 种架构/拓扑/角色/流程图形版式） + 5 套汇报剧本与页级大纲体检，固化重工蓝#213B92/中国红#D61518/微软雅黑/DHiE 标志与原件几何；另含 dsh-ppt 引擎的brand-kit/taste/exemplar 种子。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./skills/*": "./skills/*",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": ">=0.2.2-rc.3"
+  },
+  "files": [
+    "lib",
+    "skills",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-bundle",
+    "ppt",
+    "dhi",
+    "大连重工"
+  ],
+  "private": true,
+  "license": "UNLICENSED"
+}
